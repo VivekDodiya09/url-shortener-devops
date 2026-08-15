@@ -13,7 +13,7 @@ Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
     title="URL Shortener API",
-    description="A cloud-native URL shortening service",
+    description="A containerised URL shortening service",
     version="1.0.0"
 )
 
